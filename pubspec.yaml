@@ -1,0 +1,35 @@
+name: smart_clinic_app
+description: "Yapay Zeka Destekli Hastane ve Klinik Randevu Sistemi"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # SQLite veritabanı kullanımı için
+  sqflite: ^2.3.3
+
+  # Veritabanı dosya yolu işlemleri için
+  path: ^1.9.0
+
+  # Tarih ve saat formatlama işlemleri için
+  intl: ^0.19.0
+
+  # Tema yönetimi ve state management için
+  provider: ^6.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
